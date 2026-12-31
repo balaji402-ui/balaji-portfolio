@@ -1,255 +1,490 @@
-<!DOCTYPE HTML>
-<!--
-	Massively by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
+<!DOCTYPE html>
+<html lang="en">
 
 <head>
-	<title>Balaji Shashank k: Portfolio</title>
 	<meta charset="utf-8" />
-	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-	<link rel="stylesheet" href="assets/css/main.css" />
-	<noscript>
-		<link rel="stylesheet" href="assets/css/noscript.css" />
-	</noscript>
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Balaji Shashank K Portfolio</title>
+	<meta name="description" content="Personal data analytics portfolio showcasing SQL, Python, Power BI, Excel, and Databricks projects." />
+	<meta property="og:title" content="Balaji Shashank K Portfolio" />
+	<meta property="og:description" content="Personal data analytics portfolio showcasing SQL, Python, Power BI, Excel, and Databricks projects." />
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+	<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+	<link rel="stylesheet" href="assets/css/portfolio.css" />
 </head>
 
-<body class="is-preload">
+<body>
+	<a href="#main-content" class="skip-link">Skip to content</a>
 
-	<!-- Wrapper -->
-	<div id="wrapper" class="fade-in">
-
-		<!-- Intro -->
-		<div id="intro">
-			<h1>Balaji Shashank k<br />
-				portfolio</h1>
-			<p>Data Analyst skilled in SQL, Python, Tableau, Power BI, DataBricks, and AI-driven analytics, transforming
-				complex
-				data into actionable business insights<a href="https://twitter.com/ajlkn">@BalajiShashankk</a> <a
-					href="https://html5up.net"></a><br />
-				<a href="https://html5up.net/license"></a>.
-			</p>
-			<ul class="actions">
-				<li><a href="#header" class="button icon solid solo fa-arrow-down scrolly">Continue</a></li>
-			</ul>
+	<!-- Header: clean 3-zone Top Bar Contract, no menu button -->
+	<header class="site-header" id="site-header">
+		<div class="container topbar">
+			<a href="#top" class="brand">Balaji Shashank K</a>
+			<nav class="site-nav" aria-label="Primary navigation">
+				<a href="#projects">Projects</a>
+				<a href="#skills">Skills</a>
+				<a href="#about" class="nav-hide-mobile">About</a>
+				<a href="#contact" class="nav-hide-mobile">Contact</a>
+			</nav>
+			<div class="header-actions">
+				<a href="#contact" class="btn btn-primary btn-sm">Get in Touch</a>
+			</div>
 		</div>
+	</header>
 
-		<!-- Header -->
-		<header id="header">
-			<a href="index.html" class="logo">DASB</a>
-		</header>
+	<main id="main-content">
+		<!-- Split Hero -->
+		<section class="hero" id="top">
+			<div class="container">
+				<div class="hero-grid">
+					<div class="hero-copy">
+						<p class="kicker">Data Analytics · Business Intelligence</p>
+						<h1 class="hero-title">Turning raw data into <em>clear business decisions.</em></h1>
+						<p class="hero-lead">
+							I'm Balaji Shashank K, a BBA graduate and data analyst working with SQL, Python, Power BI,
+							Excel, Tableau, and Databricks to clean complex datasets, automate pipelines, and build
+							executive-ready dashboards.
+						</p>
+						<div class="hero-cta-row">
+							<a href="#projects" class="btn btn-primary">Explore Projects</a>
+							<a href="https://github.com/balaji402-ui" target="_blank" rel="noopener noreferrer" class="text-link">GitHub Profile ↗</a>
+						</div>
+					</div>
+					<div class="hero-visual">
+						<img
+							src="images/hero-data-editorial.jpg"
+							alt="Minimalist analytics workstation displaying clean monochrome charts"
+							referrerpolicy="no-referrer"
+							data-fallback-title="Data Analytics Portfolio"
+						/>
+					</div>
+				</div>
 
-		<!-- Nav -->
-		<nav id="nav">
-			<ul class="links">
-				<li class="active"><a href="index.html">Projects</a></li>
-			</ul>
-			<ul class="icons">
-				<li><a href="https://www.instagram.com/balajii.07/?hl=en" class="icon brands fa-instagram"><span
-							class="label">Instagram</span></a></li>
-				<li><a href="https://github.com/balaji402-ui" class="icon brands fa-github"><span
-							class="label">GitHub</span></a></li>
-			</ul>
-		</nav>
+				<div class="hero-facts" aria-label="Portfolio summary">
+					<div>
+						<p class="fact-value">08</p>
+						<p class="fact-label">Published analytics projects</p>
+					</div>
+					<div>
+						<p class="fact-value">06</p>
+						<p class="fact-label">Core tools across SQL, Python &amp; BI</p>
+					</div>
+					<div>
+						<p class="fact-value">02</p>
+						<p class="fact-label">Verified learning certifications</p>
+					</div>
+					<div>
+						<p class="fact-value">BBA</p>
+						<p class="fact-label">Graduate · Ballari, India</p>
+					</div>
+				</div>
+			</div>
+		</section>
 
-		<!-- Main -->
-		<div id="main">
+		<!-- Projects Showcase -->
+		<section class="section" id="projects">
+			<div class="container">
+				<div class="section-header">
+					<div>
+						<h2 class="section-title">Selected Projects</h2>
+						<p class="section-subtitle">End-to-end work spanning data cleaning, web scraping, automated pipelines, SQL modeling, and interactive dashboards.</p>
+					</div>
+				</div>
 
-			<!-- Featured Post -->
-			<article class="post featured">
-				<header class="major">
+				<!-- Interactive Filter & Sort Toolbar -->
+				<div class="project-toolbar" aria-label="Filter and sort projects">
+					<div class="filter-group" role="group" aria-label="Filter projects by category">
+						<button type="button" class="filter-btn is-active" data-filter="All" aria-pressed="true">All <span class="filter-count"></span></button>
+						<button type="button" class="filter-btn" data-filter="SQL" aria-pressed="false">SQL <span class="filter-count"></span></button>
+						<button type="button" class="filter-btn" data-filter="Python" aria-pressed="false">Python <span class="filter-count"></span></button>
+						<button type="button" class="filter-btn" data-filter="Power BI" aria-pressed="false">Power BI <span class="filter-count"></span></button>
+						<button type="button" class="filter-btn" data-filter="Databricks" aria-pressed="false">Databricks <span class="filter-count"></span></button>
+						<button type="button" class="filter-btn" data-filter="Excel" aria-pressed="false">Excel <span class="filter-count"></span></button>
+					</div>
+					<div class="sort-group">
+						<p class="result-count" id="result-count" aria-live="polite">Showing 8 projects</p>
+						<label class="sr-only" for="project-sort">Sort projects</label>
+						<select id="project-sort" class="sort-select" aria-label="Sort projects">
+							<option value="featured">Featured order</option>
+							<option value="title-asc">Title (A–Z)</option>
+							<option value="title-desc">Title (Z–A)</option>
+						</select>
+					</div>
+				</div>
 
-					<h2><a href="#">Data Cleaning in SQL<br />
-						</a></h2>
-					<p>Used MySQL to clean and preprocess the Nashville Housing dataset by fixing missing values,
-						standardizing formats, splitting address fields, removing duplicates, and optimizing the dataset
-						for analytics.</p>
-				</header>
-				<a href="#" class="image main"><img src="images/housing.jpg" alt="" /></a>
-				<ul class="actions special">
-					<li><a href="https://github.com/balaji402-ui/Data-Cleaning-Portfolio-project/blob/main/Data%20Cleaning%20Portfolio%20Project%20Queries.sql"
-							class="button large">View Project</a></li>
-				</ul>
-			</article>
-
-			<!-- Posts -->
-			<section class="posts">
-				<article>
-					<header>
-
-						<h2><a href="#">Customer Shopping Behavior Analysis<br />
-							</a></h2>
-					</header>
-					<a href="#" class="image fit"><img src="images/customer shopping analysis end to end projects.png"
-							alt="" /></a>
-					<p>A comprehensive end-to-end Data Analytics project that transforms raw customer shopping data into
-						meaningful business insights through data cleaning, exploratory analysis, SQL, interactive Power
-						BI dashboards, and executive-ready business reports using Python, PostgreSQL, and Gamma AI.</p>
-					<ul class="actions special">
-						<li><a href="https://github.com/balaji402-ui/customer-behavior-analysis" class="button"> View
-								Project </a></li>
-					</ul>
+				<!-- Featured Project -->
+				<article
+					class="featured-card"
+					id="featured-project"
+					data-categories="SQL"
+					data-title="Data Cleaning in SQL"
+					data-order="0"
+					data-image="images/housing.jpg"
+					data-url="https://github.com/balaji402-ui/Data-Cleaning-Portfolio-project/blob/main/Data%20Cleaning%20Portfolio%20Project%20Queries.sql"
+					data-description="Used MySQL to clean and preprocess the Nashville Housing dataset by fixing missing values, standardizing formats, splitting address fields, removing duplicates, and optimizing the dataset for analytics."
+				>
+					<button type="button" class="featured-media" data-preview-card aria-label="Preview Data Cleaning in SQL">
+						<img src="images/housing.jpg" alt="Data Cleaning in SQL — Nashville Housing dataset" referrerpolicy="no-referrer" data-fallback-title="Data Cleaning in SQL" />
+					</button>
+					<div class="featured-body">
+						<div class="meta-row">
+							<span class="meta-index">01</span>
+							<span class="meta-sep" aria-hidden="true">·</span>
+							<span>Featured</span>
+							<span class="meta-sep" aria-hidden="true">·</span>
+							<button type="button" class="meta-filter-link" data-filter-link="SQL">SQL</button>
+						</div>
+						<h3 class="featured-title">
+							<a href="https://github.com/balaji402-ui/Data-Cleaning-Portfolio-project/blob/main/Data%20Cleaning%20Portfolio%20Project%20Queries.sql" target="_blank" rel="noopener noreferrer">Data Cleaning in SQL</a>
+						</h3>
+						<p class="featured-desc">Used MySQL to clean and preprocess the Nashville Housing dataset by fixing missing values, standardizing formats, splitting address fields, removing duplicates, and optimizing the dataset for analytics.</p>
+						<div class="card-actions">
+							<button type="button" class="btn btn-primary btn-sm" data-preview-card>Preview</button>
+							<a href="https://github.com/balaji402-ui/Data-Cleaning-Portfolio-project/blob/main/Data%20Cleaning%20Portfolio%20Project%20Queries.sql" target="_blank" rel="noopener noreferrer" class="text-link">View on GitHub ↗</a>
+						</div>
+					</div>
 				</article>
-				<article>
-					<header>
-						<h2><a href="#">Intelligent Document Processing (IDP) with Databricks AI<br />
-							</a></h2>
-					</header>
-					<a href="#" class="image fit"><img src="images/IDP Projects.png" alt="" /></a>
-					<p>An end-to-end AI-powered document processing solution that automates data extraction from
-						business documents using Databricks AI Functions, enabling faster and more efficient data
-						processing.</p>
-					<ul class="actions special">
-						<li><a href="https://github.com/balaji402-ui/End-to-end-IDP-project" class="button">View
-								Project</a></li>
-					</ul>
-				</article>
-				<article>
-					<header>
-						<h2><a href="#">Amazon Price Tracker & Web Scraper<br />
-							</a></h2>
-					</header>
-					<a href="#" class="image fit"><img src="images/Amazon Price Tracker & Web Scraper.png" alt="" /></a>
-					<p>A Python automation project that scrapes Amazon product prices, stores price history in a CSV
-						file, and sends email alerts when the price drops below a target value.</p>
-					<ul class="actions special">
-						<li><a href="https://github.com/balaji402-ui/Data-Analyst-Portfolio/blob/main/Data-Analyst-Portfolio/Amazon_web_Scraper-checkpoint.ipynb"
-								class="button">View Project</a></li>
-					</ul>
-				</article>
-				<article>
-					<header>
-						<h2><a href="#">Wikipedia Data Web Scraper with Python<br />
-							</a></h2>
-					</header>
-					<a href="#" class="image fit"><img src="images/Wikipedia Data Web Scraper with Python.png"
-							alt="" /></a>
-					<p>Built a Python web scraper using BeautifulSoup and Requests to extract data from a Wikipedia
-						table, process it with Pandas, and export the cleaned dataset for analysis.</p>
-					<ul class="actions special">
-						<li><a href="https://github.com/balaji402-ui/Data-Analyst-Portfolio/blob/main/Data-Analyst-Portfolio/Scraping%20a%20Table%20from%20a%20Website-checkpoint.ipynb"
-								class="button">View Project</a></li>
-					</ul>
-				</article>
-				<article>
-					<header>
-						<h2><a href="#">Real-Time Cryptocurrency Data Pipeline<br />
-							</a></h2>
-					</header>
-					<a href="#" class="image fit"><img src="images/cryptocurrency.png" alt="" /></a>
-					<p>Developed a real-time cryptocurrency data collection system that automates API requests, cleans
-						and structures market data with Pandas, and maintains a historical dataset for data analysis.
-					</p>
-					<ul class="actions special">
-						<li><a href="https://github.com/balaji402-ui/Data-Analyst-Portfolio/blob/main/Data-Analyst-Portfolio/Automating%20Crypto%20Website%20API%20Pull%20Using%20Python%20-checkpoint.ipynb"
-								class="button">View Project</a></li>
-					</ul>
-				</article>
-				<article>
-					<header>
-						<h2><a href="#">Bike Buyers Data Analysis Dashboard (Excel)<br />
-							</a></h2>
-					</header>
-					<a href="#" class="image fit"><img src="images/Buyers Data Analysis Dashboard (Excel).png"
-							alt="" /></a>
-					<p>Performed an end-to-end data analysis project in Microsoft Excel by cleaning and transforming raw
-						customer data, creating PivotTables, and building an interactive dashboard to identify customer
-						demographics, purchasing trends, and business insights.</p>
-					<ul class="actions special">
-						<li><a href="https://github.com/balaji402-ui/Data-Analyst-Portfolio/tree/main/Data-Analyst-Portfolio/Excel"
-								class="button">View Project</a></li>
-					</ul>
-				</article>
-				<article>
-					<header>
-						<h2><a href="#">United States Emissions Analysis Dashboard<br />
-							</a></h2>
-					</header>
-					<a href="#" class="image fit"><img src="images/United States Emissions Analysis Dashboard.png"
-							alt="" /></a>
-					<p>Built an end-to-end emissions analytics solution using Databricks SQL by cleaning and analyzing
-						greenhouse gas data, developing SQL queries, and creating an interactive dashboard to visualize
-						emissions trends, top states, counties, and key environmental KPIs.</p>
-					<ul class="actions special">
-						<li><a href="https://github.com/balaji402-ui/United-States-Emissions-Breakdown"
-								class="button">View Project</a></li>
-					</ul>
-				</article>
-			</section>
 
-
-			<!-- Footer -->
-			<footer id="footer">
-				<section>
-					<form method="post" action="#">
-						<div class="fields">
-							<div class="field">
-								<label for="name">Name</label>
-								<input type="text" name="name" id="name" />
+				<!-- Project Grid -->
+				<div class="projects-grid" id="projects-grid">
+					<article
+						class="project-card"
+						data-categories="SQL,Python,Power BI"
+						data-title="Customer Shopping Behavior Analysis"
+						data-order="1"
+						data-image="images/customer shopping analysis end to end projects.png"
+						data-url="https://github.com/balaji402-ui/customer-behavior-analysis"
+						data-description="A comprehensive end-to-end Data Analytics project that transforms raw customer shopping data into meaningful business insights through data cleaning, exploratory analysis, SQL, interactive Power BI dashboards, and executive-ready business reports using Python, PostgreSQL, and Gamma AI."
+					>
+						<button type="button" class="card-media" data-preview-card aria-label="Preview Customer Shopping Behavior Analysis">
+							<img src="images/customer shopping analysis end to end projects.png" alt="Customer Shopping Behavior Analysis dashboard preview" referrerpolicy="no-referrer" data-fallback-title="Customer Shopping Behavior Analysis" />
+						</button>
+						<div class="card-body">
+							<div class="meta-row">
+								<span class="meta-index">02</span>
+								<span class="meta-sep" aria-hidden="true">·</span>
+								<button type="button" class="meta-filter-link" data-filter-link="SQL">SQL</button>
+								<span class="meta-sep" aria-hidden="true">·</span>
+								<button type="button" class="meta-filter-link" data-filter-link="Python">Python</button>
+								<span class="meta-sep" aria-hidden="true">·</span>
+								<button type="button" class="meta-filter-link" data-filter-link="Power BI">Power BI</button>
 							</div>
-							<div class="field">
-								<label for="email">Email</label>
-								<input type="text" name="email" id="email" />
-							</div>
-							<div class="field">
-								<label for="message">Message</label>
-								<textarea name="message" id="message" rows="3"></textarea>
+							<h3 class="card-title"><a href="https://github.com/balaji402-ui/customer-behavior-analysis" target="_blank" rel="noopener noreferrer">Customer Shopping Behavior Analysis</a></h3>
+							<p class="card-desc">End-to-end analytics transforming raw shopping data into SQL queries, interactive Power BI dashboards, and executive reports with Python, PostgreSQL, and Gamma AI.</p>
+							<div class="card-actions">
+								<button type="button" class="btn btn-secondary btn-sm" data-preview-card>Preview</button>
+								<a href="https://github.com/balaji402-ui/customer-behavior-analysis" target="_blank" rel="noopener noreferrer" class="text-link">GitHub ↗</a>
 							</div>
 						</div>
-						<ul class="actions">
-							<li><input type="submit" value="Send Message" /></li>
-						</ul>
-					</form>
-				</section>
-				<section class="split contact">
-					<section class="alt">
-						<h3>Address</h3>
-						<p>Mullangi papaamma street word no. 12<br />
-							Ballari, KA 583101</p>
-					</section>
-					<section>
-						<h3>Phone</h3>
-						<p><a href="#">(+91) 7829221502</a></p>
-					</section>
-					<section>
-						<h3>Email</h3>
-						<p><a href="#">balajishashank402@gmail.com</a></p>
-					</section>
-					<section>
-						<h3>Social</h3>
-						<ul class="icons alt">
-							</li>
-							<li><a href="https://www.instagram.com/balajii.07/?hl=en"
-									class="icon brands alt fa-instagram"><span class="label">Instagram</span></a>
-							</li>
-							<li><a href="https://github.com/balaji402-ui" class="icon brands alt fa-github"><span
-										class="label">GitHub</span></a></li>
-						</ul>
-					</section>
-				</section>
-			</footer>
+					</article>
 
-			<!-- Copyright -->
-			<div id="copyright">
-				<ul>
-					<li>&copy; Untitled</li>
-					<li>Design: <a href="https://html5up.net">HTML5 UP</a></li>
-				</ul>
+					<article
+						class="project-card"
+						data-categories="Databricks"
+						data-title="Intelligent Document Processing (IDP) with Databricks AI"
+						data-order="2"
+						data-image="images/IDP Projects.png"
+						data-url="https://github.com/balaji402-ui/End-to-end-IDP-project"
+						data-description="An end-to-end AI-powered document processing solution that automates data extraction from business documents using Databricks AI Functions, enabling faster and more efficient data processing."
+					>
+						<button type="button" class="card-media" data-preview-card aria-label="Preview Intelligent Document Processing with Databricks AI">
+							<img src="images/IDP Projects.png" alt="Intelligent Document Processing with Databricks AI preview" referrerpolicy="no-referrer" data-fallback-title="IDP with Databricks AI" />
+						</button>
+						<div class="card-body">
+							<div class="meta-row">
+								<span class="meta-index">03</span>
+								<span class="meta-sep" aria-hidden="true">·</span>
+								<button type="button" class="meta-filter-link" data-filter-link="Databricks">Databricks</button>
+							</div>
+							<h3 class="card-title"><a href="https://github.com/balaji402-ui/End-to-end-IDP-project" target="_blank" rel="noopener noreferrer">Intelligent Document Processing (IDP) with Databricks AI</a></h3>
+							<p class="card-desc">AI-powered document processing pipeline that automates structured data extraction from business documents using Databricks AI Functions.</p>
+							<div class="card-actions">
+								<button type="button" class="btn btn-secondary btn-sm" data-preview-card>Preview</button>
+								<a href="https://github.com/balaji402-ui/End-to-end-IDP-project" target="_blank" rel="noopener noreferrer" class="text-link">GitHub ↗</a>
+							</div>
+						</div>
+					</article>
+
+					<article
+						class="project-card"
+						data-categories="Python"
+						data-title="Amazon Price Tracker & Web Scraper"
+						data-order="3"
+						data-image="images/Amazon Price Tracker & Web Scraper.png"
+						data-url="https://github.com/balaji402-ui/Data-Analyst-Portfolio/blob/main/Data-Analyst-Portfolio/Amazon_web_Scraper-checkpoint.ipynb"
+						data-description="A Python automation project that scrapes Amazon product prices, stores price history in a CSV file, and sends email alerts when the price drops below a target value."
+					>
+						<button type="button" class="card-media" data-preview-card aria-label="Preview Amazon Price Tracker and Web Scraper">
+							<img src="images/Amazon Price Tracker & Web Scraper.png" alt="Amazon Price Tracker and Web Scraper preview" referrerpolicy="no-referrer" data-fallback-title="Amazon Price Tracker" />
+						</button>
+						<div class="card-body">
+							<div class="meta-row">
+								<span class="meta-index">04</span>
+								<span class="meta-sep" aria-hidden="true">·</span>
+								<button type="button" class="meta-filter-link" data-filter-link="Python">Python</button>
+							</div>
+							<h3 class="card-title"><a href="https://github.com/balaji402-ui/Data-Analyst-Portfolio/blob/main/Data-Analyst-Portfolio/Amazon_web_Scraper-checkpoint.ipynb" target="_blank" rel="noopener noreferrer">Amazon Price Tracker &amp; Web Scraper</a></h3>
+							<p class="card-desc">Python automation script that scrapes product prices, logs historical data to CSV, and dispatches email alerts on target price drops.</p>
+							<div class="card-actions">
+								<button type="button" class="btn btn-secondary btn-sm" data-preview-card>Preview</button>
+								<a href="https://github.com/balaji402-ui/Data-Analyst-Portfolio/blob/main/Data-Analyst-Portfolio/Amazon_web_Scraper-checkpoint.ipynb" target="_blank" rel="noopener noreferrer" class="text-link">GitHub ↗</a>
+							</div>
+						</div>
+					</article>
+
+					<article
+						class="project-card"
+						data-categories="Python"
+						data-title="Wikipedia Data Web Scraper with Python"
+						data-order="4"
+						data-image="images/Wikipedia Data Web Scraper with Python.png"
+						data-url="https://github.com/balaji402-ui/Data-Analyst-Portfolio/blob/main/Data-Analyst-Portfolio/Scraping%20a%20Table%20from%20a%20Website-checkpoint.ipynb"
+						data-description="Built a Python web scraper using BeautifulSoup and Requests to extract data from a Wikipedia table, process it with Pandas, and export the cleaned dataset for analysis."
+					>
+						<button type="button" class="card-media" data-preview-card aria-label="Preview Wikipedia Data Web Scraper with Python">
+							<img src="images/Wikipedia Data Web Scraper with Python.png" alt="Wikipedia Data Web Scraper with Python preview" referrerpolicy="no-referrer" data-fallback-title="Wikipedia Web Scraper" />
+						</button>
+						<div class="card-body">
+							<div class="meta-row">
+								<span class="meta-index">05</span>
+								<span class="meta-sep" aria-hidden="true">·</span>
+								<button type="button" class="meta-filter-link" data-filter-link="Python">Python</button>
+							</div>
+							<h3 class="card-title"><a href="https://github.com/balaji402-ui/Data-Analyst-Portfolio/blob/main/Data-Analyst-Portfolio/Scraping%20a%20Table%20from%20a%20Website-checkpoint.ipynb" target="_blank" rel="noopener noreferrer">Wikipedia Data Web Scraper with Python</a></h3>
+							<p class="card-desc">Web scraping workflow built with BeautifulSoup and Requests to extract HTML tables, structure them with Pandas, and export clean datasets.</p>
+							<div class="card-actions">
+								<button type="button" class="btn btn-secondary btn-sm" data-preview-card>Preview</button>
+								<a href="https://github.com/balaji402-ui/Data-Analyst-Portfolio/blob/main/Data-Analyst-Portfolio/Scraping%20a%20Table%20from%20a%20Website-checkpoint.ipynb" target="_blank" rel="noopener noreferrer" class="text-link">GitHub ↗</a>
+							</div>
+						</div>
+					</article>
+
+					<article
+						class="project-card"
+						data-categories="Python"
+						data-title="Real-Time Cryptocurrency Data Pipeline"
+						data-order="5"
+						data-image="images/cryptocurrency.png"
+						data-url="https://github.com/balaji402-ui/Data-Analyst-Portfolio/blob/main/Data-Analyst-Portfolio/Automating%20Crypto%20Website%20API%20Pull%20Using%20Python%20-checkpoint.ipynb"
+						data-description="Developed a real-time cryptocurrency data collection system that automates API requests, cleans and structures market data with Pandas, and maintains a historical dataset for data analysis."
+					>
+						<button type="button" class="card-media" data-preview-card aria-label="Preview Real-Time Cryptocurrency Data Pipeline">
+							<img src="images/cryptocurrency.png" alt="Real-Time Cryptocurrency Data Pipeline preview" referrerpolicy="no-referrer" data-fallback-title="Crypto Data Pipeline" />
+						</button>
+						<div class="card-body">
+							<div class="meta-row">
+								<span class="meta-index">06</span>
+								<span class="meta-sep" aria-hidden="true">·</span>
+								<button type="button" class="meta-filter-link" data-filter-link="Python">Python</button>
+							</div>
+							<h3 class="card-title"><a href="https://github.com/balaji402-ui/Data-Analyst-Portfolio/blob/main/Data-Analyst-Portfolio/Automating%20Crypto%20Website%20API%20Pull%20Using%20Python%20-checkpoint.ipynb" target="_blank" rel="noopener noreferrer">Real-Time Cryptocurrency Data Pipeline</a></h3>
+							<p class="card-desc">Automated market-data collector pulling live API responses, normalizing records with Pandas, and appending to a historical analysis dataset.</p>
+							<div class="card-actions">
+								<button type="button" class="btn btn-secondary btn-sm" data-preview-card>Preview</button>
+								<a href="https://github.com/balaji402-ui/Data-Analyst-Portfolio/blob/main/Data-Analyst-Portfolio/Automating%20Crypto%20Website%20API%20Pull%20Using%20Python%20-checkpoint.ipynb" target="_blank" rel="noopener noreferrer" class="text-link">GitHub ↗</a>
+							</div>
+						</div>
+					</article>
+
+					<article
+						class="project-card"
+						data-categories="Excel"
+						data-title="Bike Buyers Data Analysis Dashboard (Excel)"
+						data-order="6"
+						data-image="images/Buyers Data Analysis Dashboard (Excel).png"
+						data-url="https://github.com/balaji402-ui/Data-Analyst-Portfolio/tree/main/Data-Analyst-Portfolio/Excel"
+						data-description="Performed an end-to-end data analysis project in Microsoft Excel by cleaning and transforming raw customer data, creating PivotTables, and building an interactive dashboard to identify customer demographics, purchasing trends, and business insights."
+					>
+						<button type="button" class="card-media" data-preview-card aria-label="Preview Bike Buyers Data Analysis Dashboard in Excel">
+							<img src="images/Buyers Data Analysis Dashboard (Excel).png" alt="Bike Buyers Data Analysis Dashboard in Excel preview" referrerpolicy="no-referrer" data-fallback-title="Bike Buyers Excel Dashboard" />
+						</button>
+						<div class="card-body">
+							<div class="meta-row">
+								<span class="meta-index">07</span>
+								<span class="meta-sep" aria-hidden="true">·</span>
+								<button type="button" class="meta-filter-link" data-filter-link="Excel">Excel</button>
+							</div>
+							<h3 class="card-title"><a href="https://github.com/balaji402-ui/Data-Analyst-Portfolio/tree/main/Data-Analyst-Portfolio/Excel" target="_blank" rel="noopener noreferrer">Bike Buyers Data Analysis Dashboard (Excel)</a></h3>
+							<p class="card-desc">Microsoft Excel analysis featuring cleaned customer records, dynamic PivotTables, and an interactive demographic purchasing dashboard.</p>
+							<div class="card-actions">
+								<button type="button" class="btn btn-secondary btn-sm" data-preview-card>Preview</button>
+								<a href="https://github.com/balaji402-ui/Data-Analyst-Portfolio/tree/main/Data-Analyst-Portfolio/Excel" target="_blank" rel="noopener noreferrer" class="text-link">GitHub ↗</a>
+							</div>
+						</div>
+					</article>
+
+					<article
+						class="project-card"
+						data-categories="Databricks,SQL"
+						data-title="United States Emissions Analysis Dashboard"
+						data-order="7"
+						data-image="images/United States Emissions Analysis Dashboard.png"
+						data-url="https://github.com/balaji402-ui/United-States-Emissions-Breakdown"
+						data-description="Built an end-to-end emissions analytics solution using Databricks SQL by cleaning and analyzing greenhouse gas data, developing SQL queries, and creating an interactive dashboard to visualize emissions trends, top states, counties, and key environmental KPIs."
+					>
+						<button type="button" class="card-media" data-preview-card aria-label="Preview United States Emissions Analysis Dashboard">
+							<img src="images/United States Emissions Analysis Dashboard.png" alt="United States Emissions Analysis Dashboard preview" referrerpolicy="no-referrer" data-fallback-title="US Emissions Dashboard" />
+						</button>
+						<div class="card-body">
+							<div class="meta-row">
+								<span class="meta-index">08</span>
+								<span class="meta-sep" aria-hidden="true">·</span>
+								<button type="button" class="meta-filter-link" data-filter-link="Databricks">Databricks</button>
+								<span class="meta-sep" aria-hidden="true">·</span>
+								<button type="button" class="meta-filter-link" data-filter-link="SQL">SQL</button>
+							</div>
+							<h3 class="card-title"><a href="https://github.com/balaji402-ui/United-States-Emissions-Breakdown" target="_blank" rel="noopener noreferrer">United States Emissions Analysis Dashboard</a></h3>
+							<p class="card-desc">Greenhouse gas analytics built in Databricks SQL with exploratory queries and an interactive dashboard tracking top states, counties, and KPIs.</p>
+							<div class="card-actions">
+								<button type="button" class="btn btn-secondary btn-sm" data-preview-card>Preview</button>
+								<a href="https://github.com/balaji402-ui/United-States-Emissions-Breakdown" target="_blank" rel="noopener noreferrer" class="text-link">GitHub ↗</a>
+							</div>
+						</div>
+					</article>
+				</div>
+
+				<div class="empty-state" id="projects-empty" hidden>No projects match this filter yet.</div>
 			</div>
+		</section>
 
+		<!-- Skills & About -->
+		<section class="section" id="skills">
+			<div class="container">
+				<h2 class="section-title">Technical Toolkit</h2>
+				<p class="section-subtitle">Practical tools used to move data from raw exports to clear reporting.</p>
+
+				<div class="skills-grid">
+					<div class="skill-col">
+						<p class="skill-index">01</p>
+						<h3 class="skill-title">Databases &amp; SQL</h3>
+						<p class="skill-desc">Cleaning, deduplicating, standardizing schemas, and writing analytical queries for business datasets.</p>
+						<p class="skill-list">MySQL · PostgreSQL · Databricks SQL</p>
+					</div>
+					<div class="skill-col">
+						<p class="skill-index">02</p>
+						<h3 class="skill-title">Python &amp; Automation</h3>
+						<p class="skill-desc">Collecting data from APIs and web pages, structuring tables, and automating repetitive tracking workflows.</p>
+						<p class="skill-list">Pandas · BeautifulSoup · Requests</p>
+					</div>
+					<div class="skill-col">
+						<p class="skill-index">03</p>
+						<h3 class="skill-title">BI &amp; Applied AI</h3>
+						<p class="skill-desc">Building clear executive dashboards and automating document extraction with modern analytics platforms.</p>
+						<p class="skill-list">Power BI · Excel · Tableau · Databricks AI</p>
+					</div>
+				</div>
+
+				<div class="about-split" id="about">
+					<div>
+						<h2 class="section-title">About</h2>
+						<p class="about-prose">
+							I am a BBA graduate with a strong focus on Data Analytics and Business Intelligence.
+							I enjoy turning messy, real-world datasets into structured analysis and interactive
+							visuals that help teams make better decisions using SQL, Excel, Power BI, Tableau,
+							Python, and Databricks.
+						</p>
+					</div>
+					<div>
+						<h2 class="section-title">Certifications</h2>
+						<ul class="cert-list">
+							<li>
+								<p class="cert-name">Employability Skills</p>
+								<p class="cert-org">Infosys Springboard</p>
+							</li>
+							<li>
+								<p class="cert-name">Data Analytics Learning Projects</p>
+								<p class="cert-org">Hands-on portfolio across SQL, Python, Excel, and Databricks</p>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Contact -->
+		<section class="section" id="contact">
+			<div class="container">
+				<div class="contact-grid">
+					<div>
+						<h2 class="section-title">Let's work together.</h2>
+						<p class="section-subtitle">Open to data analyst roles, internships, and analytics collaborations.</p>
+
+						<ul class="contact-list">
+							<li class="contact-item">
+								<p class="contact-label">Email</p>
+								<p class="contact-value">
+									<a href="mailto:balajishashank402@gmail.com">balajishashank402@gmail.com</a>
+									<button type="button" class="copy-btn" id="copy-email-btn" data-copy="balajishashank402@gmail.com">Copy</button>
+								</p>
+							</li>
+							<li class="contact-item">
+								<p class="contact-label">Phone</p>
+								<p class="contact-value"><a href="tel:+917829221502">(+91) 7829221502</a></p>
+							</li>
+							<li class="contact-item">
+								<p class="contact-label">Location</p>
+								<p class="contact-value">Mullangi papaamma street word no. 12, Ballari, KA 583101</p>
+							</li>
+						</ul>
+
+						<div class="social-row">
+							<a href="https://github.com/balaji402-ui" target="_blank" rel="noopener noreferrer" class="text-link">GitHub ↗</a>
+							<a href="https://www.linkedin.com/in/balaji-shashank-k-074755366" target="_blank" rel="noopener noreferrer" class="text-link">LinkedIn ↗</a>
+							<a href="https://www.instagram.com/balajii.07/?hl=en" target="_blank" rel="noopener noreferrer" class="text-link">Instagram ↗</a>
+						</div>
+					</div>
+
+					<form class="contact-form" id="contact-form" action="mailto:balajishashank402@gmail.com" method="get" novalidate>
+						<div class="form-field">
+							<label for="name">Name</label>
+							<input type="text" id="name" name="name" placeholder="Your name" required />
+						</div>
+						<div class="form-field">
+							<label for="email">Email</label>
+							<input type="email" id="email" name="email" placeholder="you@example.com" required />
+						</div>
+						<div class="form-field">
+							<label for="message">Message</label>
+							<textarea id="message" name="message" rows="4" placeholder="Tell me about the project or role..." required></textarea>
+						</div>
+						<button type="submit" class="btn btn-primary">Prepare Email</button>
+						<p class="form-status" id="form-status" role="status" aria-live="polite" hidden></p>
+					</form>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container footer-inner">
+			<span>&copy; 2026 Balaji Shashank K</span>
+			<a href="#top" class="text-link">Back to top ↑</a>
 		</div>
+	</footer>
 
-		<!-- Scripts -->
-		<script src="assets/js/jquery.min.js"></script>
-		<script src="assets/js/jquery.scrollex.min.js"></script>
-		<script src="assets/js/jquery.scrolly.min.js"></script>
-		<script src="assets/js/browser.min.js"></script>
-		<script src="assets/js/breakpoints.min.js"></script>
-		<script src="assets/js/util.js"></script>
-		<script src="assets/js/main.js"></script>
+	<!-- Project Preview Lightbox -->
+	<div class="lightbox" id="project-lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-title" hidden>
+		<div class="lightbox-dialog">
+			<button type="button" class="lightbox-close" id="lb-close" aria-label="Close preview">&times;</button>
+			<div class="lightbox-media">
+				<img id="lb-image" src="" alt="" referrerpolicy="no-referrer" />
+			</div>
+			<div class="lightbox-body">
+				<p class="meta-row" id="lb-meta"></p>
+				<h3 class="lightbox-title" id="lb-title"></h3>
+				<p class="lightbox-desc" id="lb-desc"></p>
+				<a id="lb-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">View on GitHub ↗</a>
+				<div class="lightbox-nav">
+					<button type="button" class="btn btn-secondary btn-sm" id="lb-prev">← Prev</button>
+					<span class="result-count" id="lb-counter"></span>
+					<button type="button" class="btn btn-secondary btn-sm" id="lb-next">Next →</button>
+				</div>
+			</div>
+		</div>
+	</div>
 
+	<script src="assets/js/portfolio.js"></script>
 </body>
 
 </html>
